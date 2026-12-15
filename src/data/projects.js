@@ -129,7 +129,7 @@ const projects = [
     category: "Web",
     stack: ["React", "Vite", "Framer Motion", "i18next"],
     github: "https://github.com/Zangafigue/portfolio",
-    live: null,
+    live: "https://portfolio-zangafigue.vercel.app",
     featured: false,
   },
   {

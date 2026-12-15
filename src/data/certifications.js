@@ -2,6 +2,15 @@
 // la date est bilingue { en, fr }. Voir src/i18n/localize.js (useLoc()).
 const certifications = [
   {
+    id: 6,
+    name: "Ethical Hacker",
+    issuer: "Cybastion IT Academy / Cisco Networking Academy",
+    date: { en: "Nov 2026", fr: "Nov. 2026" },
+    credentialUrl: null,
+    skills: ["Ethical Hacking", "Cybersecurity"],
+    color: "#a855f7",
+  },
+  {
     id: 1,
     name: "Introduction to Critical Infrastructure Protection (ICIP)",
     issuer: "OPSWAT Academy",
