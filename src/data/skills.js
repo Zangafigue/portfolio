@@ -28,6 +28,14 @@ const skills = [
     items: ["Gemini", "Groq / Llama 3.3", "MCP", "Prompt engineering"],
   },
   {
+    category: { en: "Security", fr: "Sécurité" },
+    color: "#a855f7",
+    items: [
+      "Ethical hacking",
+      { en: "Critical infrastructure security (intro)", fr: "Sécurité des infrastructures critiques (initiation)" },
+    ],
+  },
+  {
     category: { en: "DevOps & Tools", fr: "DevOps & Outils" },
     color: "#0ea5e9",
     items: ["Git / GitHub", "Docker", "Vite", "Render", "Vercel"],

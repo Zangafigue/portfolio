@@ -11,7 +11,7 @@
 
 - **Nom** : **Zangafigue Mathias TRAORE** — forme sans accent, seule forme autorisée dans les textes, handles, URLs et noms de fichiers (règle de marque : une forme diacritée est intapable). La forme stylisée « Zǎngãfīgē » est réservée au logo / à l'identité visuelle.
 - **Localisation** : Koudougou, Burkina Faso
-- **École** : Burkina Institute of Technology (BIT) — Licence Informatique, 2ᵉ année (option *Programmation & Entrepreneuriat*)
+- **École** : Burkina Institute of Technology (BIT) — Licence Informatique, 3ᵉ année depuis octobre 2026 (option *Programmation & Entrepreneuriat*)
 - **Statut** : étudiant · **stage développeur web & mobile terminé le 26 septembre 2026 chez WoeLab / HubCity Africa** · **freelance** (Fiverr, codeur.com) · ouvert aux opportunités
 - **Email** : mathiaszangafigue@gmail.com
 - **GitHub** : https://github.com/Zangafigue
@@ -69,6 +69,7 @@
 
 ## 5. Certifications
 
+- **Ethical Hacker** — Cybastion IT Academy / Cisco Networking Academy (nov. 2026)
 - **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy (mai 2026)
 - **Introduction to Model Context Protocol (MCP)** — Anthropic Academy (avr. 2026)
 - **AI Fluency for Students** — Anthropic Academy (avr. 2026)

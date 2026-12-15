@@ -92,6 +92,26 @@ const timeline = [
   },
   {
     id: 10,
+    year: { en: "October 2026", fr: "Octobre 2026" },
+    title: { en: "3rd year at BIT", fr: "3ᵉ année au BIT" },
+    description: {
+      en: "Started my third year (Licence 3) on the Programming & Entrepreneurship track.",
+      fr: "Début de la 3ᵉ année (Licence 3), option Programmation & Entrepreneuriat.",
+    },
+    type: "education",
+  },
+  {
+    id: 11,
+    year: { en: "November 2026", fr: "Novembre 2026" },
+    title: { en: "Ethical Hacker certification", fr: "Certification Hacker éthique" },
+    description: {
+      en: "Completed the Ethical Hacker course from Cybastion IT Academy (Cisco Networking Academy), building on my interest in security.",
+      fr: "Cours Ethical Hacker de Cybastion IT Academy (Cisco Networking Academy), dans la continuité de mon intérêt pour la sécurité.",
+    },
+    type: "certification",
+  },
+  {
+    id: 12,
     year: { en: "2026", fr: "2026" },
     title: { en: "Freelance & product work", fr: "Freelance & développement produit" },
     description: {
